@@ -2,4 +2,4 @@
 
 ## Index
 
-* [Create a new Training-Module Repository](/create-a-new-training-module-Repository)
+* [Create a new Training-Module Repository](create-a-new-training-module-Repository)
