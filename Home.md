@@ -2,7 +2,7 @@
 
 ## New Training-Module
 
-* [Create a new Training-Module Repository](New/Create-a-new-Training-Module-Repository)
+* [Create a new Training-Module Repository](Create-a-new-Training-Module-Repository)
 
 ## Use a Training-Module
 
